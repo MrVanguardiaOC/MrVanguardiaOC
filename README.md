@@ -262,7 +262,11 @@ Nota: mi cuenta anterior @MrVanguardia fue suspendida en nov 2026; solicité rei
 
 <div align="center">
 <a href="https://github.com/MrVanguardiaOC">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MrVanguardiaOC&hide_border=true&color=EE6A42&line=19221D&point=19221D&bg_color=EEEAE0&area_color=DBFA75" alt="Activity Graph" />
+<img
+  width="95%"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MrVanguardiaOC&hide_border=true&color=EE6A42&line=19221D&point=19221D&bg_color=EEEAE0&area_color=DBFA75"
+  alt="Activity Graph"
+/>
 </a>
 </div>
 
