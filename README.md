@@ -232,27 +232,12 @@ desarrollo modular con Claude Code. Investigación activa.
 <br/>
 
 <!-- ════════════════════════════════════════════════════════════════ -->
-<!-- AHORA MISMO -->
-<!-- ════════════════════════════════════════════════════════════════ -->
-
-04 / Ahora
-text
-┌───────┬──────────────────────────────────────────────────────────────────┐
-│  NOW  │  Llevando a OFICIO CERO al gaming (intros y juegos con ident OC)   │
-│       │  Preparando Garage Zero para prueba abierta en Google Play       │
-│       │  Mejorando ClickFiscal en privado (motor e-CF)                   │
-│       │  Retomando ALICE Velmoria con Claude Code                       │
-│       │  Cuenta anterior @MrVanguardia suspendida; ahora @MrVanguardiaOC  │
-└───────┴──────────────────────────────────────────────────────────────────┘
-<br/>
-
-<!-- ════════════════════════════════════════════════════════════════ -->
 <!-- STATS -->
 <!-- Cambia MrVanguardiaOC por tu usuario real cuando recuperes la -->
 <!-- cuenta (o por el usuario nuevo si GitHub te da otro). -->
 <!-- ════════════════════════════════════════════════════════════════ -->
 
-05 / GitHub
+04 / GitHub
 Nota: mi cuenta anterior @MrVanguardia fue suspendida en nov 2026; solicité reinstauración a GitHub Support y sigo publicando bajo @MrVanguardiaOC. Los enlaces de los widgets apuntan al usuario activo.
 
 <div align="center">
@@ -287,7 +272,7 @@ Nota: mi cuenta anterior @MrVanguardia fue suspendida en nov 2026; solicité rei
 <!-- ESTUDIO · OFICIO CERO -->
 <!-- ════════════════════════════════════════════════════════════════ -->
 
-06 / Estudio
+05 / Estudio
 <table>
 <tr>
 <td valign="top" width="50%">
@@ -325,7 +310,7 @@ arquitectura, auditoría y seguridad · hosting y mantenimiento.
 <!-- CONTACTO -->
 <!-- ════════════════════════════════════════════════════════════════ -->
 
-07 / Hablemos
+06 / Hablemos
 <p align="center">
 <a href="mailto:hola@oficiocero.com">
 <img src="https://img.shields.io/badge/✉_oficiocero.com-19221D?style=flat-square&logo=gmail&logoColor=DBFA75" />
